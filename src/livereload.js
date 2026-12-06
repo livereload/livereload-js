@@ -19,7 +19,7 @@ class LiveReload {
           ? this.window.console
           : {
               log () {},
-              error: this.window.console.error.bind(this.window.console)
+              error: (...args) => this.window.console.error(...args)
             }
         : {
             log () {},
